@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T05:55:51.716536+09:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:48:39.393474+09:00",
   "items": [
     {
       "zodiac": "쥐",
-      "number": 35
+      "number": 41
     },
     {
       "zodiac": "소",
-      "number": 3
+      "number": 11
     },
     {
       "zodiac": "호랑이",
-      "number": 37
+      "number": 21
     },
     {
       "zodiac": "토끼",
-      "number": 7
+      "number": 8
     },
     {
       "zodiac": "용",
-      "number": 27
-    },
-    {
-      "zodiac": "뱀",
-      "number": 25
-    },
-    {
-      "zodiac": "말",
-      "number": 29
-    },
-    {
-      "zodiac": "양",
-      "number": 42
-    },
-    {
-      "zodiac": "원숭이",
       "number": 4
     },
     {
+      "zodiac": "뱀",
+      "number": 31
+    },
+    {
+      "zodiac": "말",
+      "number": 40
+    },
+    {
+      "zodiac": "양",
+      "number": 39
+    },
+    {
+      "zodiac": "원숭이",
+      "number": 34
+    },
+    {
       "zodiac": "닭",
-      "number": 1
+      "number": 19
     },
     {
       "zodiac": "개",
-      "number": 2
+      "number": 23
     },
     {
       "zodiac": "돼지",
